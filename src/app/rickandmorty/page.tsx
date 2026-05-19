@@ -1,5 +1,6 @@
 import Link from "next/link";
 import Image from "next/image";
+import SearchBar from "./SearchBar";  // ← agrega aquí
 import { CharacterResponse } from "../../types/rickAndMorty";
 
 async function getCharacters(): Promise<CharacterResponse> {
@@ -135,6 +136,7 @@ export default async function RickAndMortyPage() {
 
       {/* Main */}
       <main style={{ maxWidth: 1280, margin: "0 auto", padding: "40px 16px", position: "relative", zIndex: 1 }}>
+        <SearchBar />  {/* ← agrega esta línea */}
         <div style={{
           display: "grid",
           gridTemplateColumns: "repeat(auto-fill, minmax(160px, 1fr))",
